@@ -1,0 +1,108 @@
+/* =========================================================
+   GENERAL
+========================================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+
+/* =========================================================
+   404 SECTION
+========================================================= */
+
+.error-section {
+    background-color: #f8f9fa;
+}
+
+
+/* =========================================================
+   404 NUMBER
+========================================================= */
+
+.error-number {
+    color: rgb(0, 202, 0);
+    font-size: 150px;
+    font-weight: 700;
+    line-height: 1;
+    margin-bottom: 15px;
+}
+
+
+/* =========================================================
+   ERROR ICON
+========================================================= */
+
+.error-icon i {
+    color: #ffc107;
+    font-size: 45px;
+}
+
+
+/* =========================================================
+   HEADING
+========================================================= */
+
+.error-section h1 {
+    color: #45595b;
+    font-size: 40px;
+}
+
+
+/* =========================================================
+   HOME BUTTON
+========================================================= */
+
+.home-btn {
+    background-color: rgb(0, 202, 0);
+    color: white;
+    border: 1px solid rgb(0, 202, 0);
+}
+
+.home-btn:hover {
+    background-color: rgb(0, 160, 0);
+    border-color: rgb(0, 160, 0);
+    color: white;
+}
+
+
+/* =========================================================
+   SHOP BUTTON
+========================================================= */
+
+.shop-btn {
+    color: rgb(0, 180, 0);
+    background-color: white;
+    border: 1px solid rgb(0, 202, 0);
+}
+
+.shop-btn:hover {
+    background-color: rgb(0, 202, 0);
+    color: white;
+}
+
+
+/* =========================================================
+   RESPONSIVE CUSTOMIZATION
+========================================================= */
+
+@media (max-width: 576px) {
+
+    .error-number {
+        font-size: 100px;
+    }
+
+    .error-section h1 {
+        font-size: 30px;
+    }
+
+    .error-section p {
+        font-size: 16px !important;
+    }
+
+}

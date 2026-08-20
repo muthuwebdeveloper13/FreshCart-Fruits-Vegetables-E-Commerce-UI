@@ -1,0 +1,90 @@
+/* =========================================================
+   GENERAL
+========================================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+
+/* =========================================================
+   LOGIN SECTION
+========================================================= */
+
+.login-section {
+    background-color: #f5f5f5;
+}
+
+
+/* =========================================================
+   LOGIN CARD
+========================================================= */
+
+.login-card {
+    border: 1px solid #eeeeee;
+}
+
+
+/* =========================================================
+   LOGO
+========================================================= */
+
+.fruitables-logo {
+    color: rgb(0, 202, 0);
+    font-size: 38px;
+}
+
+
+/* =========================================================
+   INPUT
+========================================================= */
+
+.input-group-text {
+    background-color: #f8f9fa;
+    color: rgb(0, 202, 0);
+}
+
+.form-control:focus {
+    border-color: rgb(0, 202, 0);
+    box-shadow: 0 0 0 0.2rem rgba(0, 202, 0, 0.15);
+}
+
+
+/* =========================================================
+   LOGIN BUTTON
+========================================================= */
+
+.login-btn {
+    background-color: rgb(0, 202, 0);
+    color: white;
+    border: none;
+}
+
+.login-btn:hover {
+    background-color: rgb(0, 160, 0);
+    color: white;
+}
+
+
+/* =========================================================
+   LINKS
+========================================================= */
+
+.forgot-link,
+.register-link,
+.home-link {
+    color: rgb(0, 180, 0);
+    text-decoration: none;
+}
+
+.forgot-link:hover,
+.register-link:hover,
+.home-link:hover {
+    color: rgb(0, 120, 0);
+    text-decoration: underline;
+}

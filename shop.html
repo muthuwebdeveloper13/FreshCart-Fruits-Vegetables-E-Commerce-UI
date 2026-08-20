@@ -1,0 +1,1344 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Shop | Fruitables</title>
+
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+        integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="shop.css">
+</head>
+
+<body>
+
+    <!-- =====================================================
+         TOP INFORMATION BAR
+    ====================================================== -->
+
+    <div class="top-info-wrapper">
+        <div class="container">
+            <div class="top-info-bar">
+
+                <div class="top-contact">
+                    <span>
+                        <i class="fa-solid fa-location-dot"></i>
+                        321 Street, New York
+                    </span>
+
+                    <span>
+                        <i class="fa-solid fa-envelope"></i>
+                        email@example.com
+                    </span>
+                </div>
+
+                <div class="top-links">
+                    <a href="#">Privacy Policy</a>
+                    <span>/</span>
+
+                    <a href="#">Terms of Use</a>
+                    <span>/</span>
+
+                    <a href="#">Sales and Refunds</a>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+
+    <!-- =====================================================
+         NAVBAR
+    ====================================================== -->
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top main-navbar">
+
+        <div class="container">
+
+            <!-- Logo -->
+            <a class="navbar-brand logo" href="./index.html">
+                Fruitables
+            </a>
+
+            <!-- Mobile Toggle -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar"
+                aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+
+            <!-- Navbar Content -->
+            <div class="collapse navbar-collapse" id="mainNavbar">
+
+                <!-- Navigation Links -->
+                <ul class="navbar-nav mx-auto mb-3 mb-lg-0">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="./index.html">
+                            Home
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="./shop.html">
+                            Shop
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="./shopDetails.html">
+                            Shop Detail
+                        </a>
+                    </li>
+
+                    <!-- Dropdown -->
+                    <li class="nav-item dropdown">
+
+                        <a class="nav-link dropdown-toggle" href="#" id="pagesDropdown" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+
+                            Cart
+
+                        </a>
+
+                        <ul class="dropdown-menu" aria-labelledby="pagesDropdown">
+
+                            <li>
+                                <a class="dropdown-item" href="./cart.html">
+                                    Cart
+                                </a>
+                            </li>
+
+                            <li>
+                                <a class="dropdown-item" href="./404.html">
+                                    404 Page
+                                </a>
+                            </li>
+
+                        </ul>
+
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="./contact.html">
+                            Contact
+                        </a>
+                    </li>
+
+                </ul>
+
+
+                <!-- Navbar Icons -->
+                <div class="navbar-icons">
+
+                    <a href="#" aria-label="Search">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </a>
+
+                    <a href="cart.html" class="cart-icon" aria-label="Shopping cart">
+
+                        <i class="fa-solid fa-bag-shopping"></i>
+
+                        <span class="cart-badge">
+                            3
+                        </span>
+
+                    </a>
+
+                    <a href="login.html" aria-label="User account">
+                        <i class="fa-solid fa-user"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+
+    <!-- =====================================================
+         HERO
+    ====================================================== -->
+
+    <section class="shop-hero">
+
+        <div class="container">
+
+            <div class="shop-hero-content">
+
+                <h1>Shop</h1>
+
+                <nav aria-label="breadcrumb">
+
+                    <ol class="breadcrumb justify-content-center">
+
+                        <li class="breadcrumb-item">
+                            <a href="index.html">
+                                Home
+                            </a>
+                        </li>
+
+                        <li class="breadcrumb-item">
+                            Pages
+                        </li>
+
+                        <li class="breadcrumb-item active" aria-current="page">
+
+                            Shop
+
+                        </li>
+
+                    </ol>
+
+                </nav>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================================
+         SHOP SECTION
+    ====================================================== -->
+
+    <main class="container shop-section">
+
+
+        <!-- Shop Heading -->
+        <div class="row mb-4">
+
+            <div class="col-12">
+
+                <h2 class="shop-title">
+                    Fresh Fruit Shop
+                </h2>
+
+            </div>
+
+        </div>
+
+
+        <!-- =================================================
+             SEARCH + SORT
+        ================================================== -->
+
+        <div class="row align-items-center mb-4 g-3">
+
+            <!-- Search -->
+            <div class="col-12 col-md-6 col-lg-4">
+
+                <div class="search-box">
+
+                    <input type="text" class="form-control" placeholder="Search products..."
+                        aria-label="Search products">
+
+                    <button type="button" aria-label="Search">
+
+                        <i class="fa-solid fa-magnifying-glass"></i>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- Spacer -->
+            <div class="col-lg-4 d-none d-lg-block"></div>
+
+
+            <!-- Sort -->
+            <div class="col-12 col-md-6 col-lg-4">
+
+                <div class="sort-box">
+
+                    <label for="sorting">
+                        Sort By:
+                    </label>
+
+                    <select id="sorting" class="form-select">
+
+                        <option value="default">
+                            Default Sorting
+                        </option>
+
+                        <option value="popularity">
+                            Popularity
+                        </option>
+
+                        <option value="price-low">
+                            Price: Low to High
+                        </option>
+
+                        <option value="price-high">
+                            Price: High to Low
+                        </option>
+
+                        <option value="organic">
+                            Organic
+                        </option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- =================================================
+             SIDEBAR + PRODUCTS
+        ================================================== -->
+
+        <div class="row g-4">
+
+
+            <!-- =================================================
+                 SIDEBAR
+            ================================================== -->
+
+            <aside class="col-12 col-lg-3">
+
+                <div class="shop-sidebar">
+
+
+                    <!-- Categories -->
+                    <div class="sidebar-section">
+
+                        <h3>
+                            Categories
+                        </h3>
+
+                        <ul class="category-list">
+
+                            <li>
+                                <a href="#">
+                                    <span>
+                                        <i class="fa-solid fa-apple-whole"></i>
+                                        Apples
+                                    </span>
+                                    <span>(2)</span>
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="#">
+                                    <span>
+                                        <i class="fa-solid fa-apple-whole"></i>
+                                        Oranges
+                                    </span>
+                                    <span>(5)</span>
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="#">
+                                    <span>
+                                        <i class="fa-solid fa-apple-whole"></i>
+                                        Strawberries
+                                    </span>
+                                    <span>(3)</span>
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="#">
+                                    <span>
+                                        <i class="fa-solid fa-apple-whole"></i>
+                                        Banana
+                                    </span>
+                                    <span>(7)</span>
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="#">
+                                    <span>
+                                        <i class="fa-solid fa-apple-whole"></i>
+                                        Pumpkin
+                                    </span>
+                                    <span>(6)</span>
+                                </a>
+                            </li>
+
+                        </ul>
+
+                    </div>
+
+
+                    <!-- Price -->
+                    <div class="sidebar-section">
+
+                        <h3>
+                            Price
+                        </h3>
+
+                        <input type="range" class="form-range" min="0" max="100" value="50" id="priceRange">
+
+                        <div class="price-range-values">
+                            <span>$0</span>
+                            <span>$100</span>
+                        </div>
+
+                    </div>
+
+
+                    <!-- Additional -->
+                    <div class="sidebar-section">
+
+                        <h3>
+                            Additional
+                        </h3>
+
+                        <div class="form-check mb-2">
+
+                            <input class="form-check-input" type="radio" name="additional" id="organic" value="Organic">
+
+                            <label class="form-check-label" for="organic">
+
+                                Organic
+
+                            </label>
+
+                        </div>
+
+
+                        <div class="form-check mb-2">
+
+                            <input class="form-check-input" type="radio" name="additional" id="fresh" value="Fresh">
+
+                            <label class="form-check-label" for="fresh">
+
+                                Fresh
+
+                            </label>
+
+                        </div>
+
+
+                        <div class="form-check mb-2">
+
+                            <input class="form-check-input" type="radio" name="additional" id="sales" value="Sales">
+
+                            <label class="form-check-label" for="sales">
+
+                                Sales
+
+                            </label>
+
+                        </div>
+
+
+                        <div class="form-check mb-2">
+
+                            <input class="form-check-input" type="radio" name="additional" id="discount"
+                                value="Discount">
+
+                            <label class="form-check-label" for="discount">
+
+                                Discount
+
+                            </label>
+
+                        </div>
+
+
+                        <div class="form-check">
+
+                            <input class="form-check-input" type="radio" name="additional" id="expired" value="Expired">
+
+                            <label class="form-check-label" for="expired">
+
+                                Expired
+
+                            </label>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Featured Products -->
+                    <div class="sidebar-section">
+
+                        <h3>
+                            Featured Products
+                        </h3>
+
+
+                        <!-- Featured Product -->
+                        <div class="featured-product">
+
+                            <img src="image/featur-1.jpg" alt="Big Banana">
+
+                            <div>
+
+                                <h5>
+                                    Big Banana
+                                </h5>
+
+                                <div class="stars">
+
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star text-secondary"></i>
+
+                                </div>
+
+                                <p>
+                                    $2.99
+                                    <del>$4.11</del>
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- Featured Product -->
+                        <div class="featured-product">
+
+                            <img src="image/featur-2.jpg" alt="Fresh Banana">
+
+                            <div>
+
+                                <h5>
+                                    Fresh Banana
+                                </h5>
+
+                                <div class="stars">
+
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star text-secondary"></i>
+
+                                </div>
+
+                                <p>
+                                    $3.49
+                                    <del>$4.50</del>
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- Featured Product -->
+                        <div class="featured-product">
+
+                            <img src="image/featur-3.jpg" alt="Organic Banana">
+
+                            <div>
+
+                                <h5>
+                                    Organic Banana
+                                </h5>
+
+                                <div class="stars">
+
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star text-secondary"></i>
+
+                                </div>
+
+                                <p>
+                                    $2.75
+                                    <del>$3.90</del>
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+                        <button class="btn btn-outline-warning rounded-pill w-100 featured-button">
+
+                            View More
+
+                        </button>
+
+                    </div>
+
+
+                    <!-- Banner -->
+                    <div class="sidebar-banner">
+
+                        <img src="image/banner-fruits.jpeg" alt="Fresh Fruits Banner">
+
+                        <div class="banner-text">
+
+                            <span>Fresh</span>
+                            <span>Fruits</span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </aside>
+
+
+            <!-- =================================================
+                 PRODUCT SECTION
+            ================================================== -->
+
+            <section class="col-12 col-lg-9">
+
+                <div class="row g-4">
+
+
+                    <!-- Product 1 -->
+                    <div class="col-12 col-sm-6 col-xl-4">
+
+                        <div class="product-card">
+
+                            <div class="product-image">
+
+                                <img src="image/Pomegranate.jpg" alt="Pomegranate">
+
+                                <span class="product-category">
+                                    Fruits
+                                </span>
+
+                            </div>
+
+                            <div class="product-body">
+
+                                <h4>
+                                    Pomegranate
+                                </h4>
+
+                                <p>
+                                    Fresh and organic pomegranate with
+                                    delicious natural flavor.
+                                </p>
+
+                                <div class="product-footer">
+
+                                    <strong>
+                                        $12.99 / kg
+                                    </strong>
+
+                                    <button type="button" class="add-cart-btn">
+
+                                        <i class="fa-solid fa-bag-shopping"></i>
+                                        Add to cart
+
+                                    </button>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Product 2 -->
+                    <div class="col-12 col-sm-6 col-xl-4">
+
+                        <div class="product-card">
+
+                            <div class="product-image">
+
+                                <img src="image/straberry-1.jpg" alt="Strawberry">
+
+                                <span class="product-category">
+                                    Fruits
+                                </span>
+
+                            </div>
+
+                            <div class="product-body">
+
+                                <h4>
+                                    Strawberry
+                                </h4>
+
+                                <p>
+                                    Fresh juicy strawberries selected
+                                    from quality farms.
+                                </p>
+
+                                <div class="product-footer">
+
+                                    <strong>
+                                        $12.99 / kg
+                                    </strong>
+
+                                    <button type="button" class="add-cart-btn">
+
+                                        <i class="fa-solid fa-bag-shopping"></i>
+                                        Add to cart
+
+                                    </button>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Product 3 -->
+                    <div class="col-12 col-sm-6 col-xl-4">
+
+                        <div class="product-card">
+
+                            <div class="product-image">
+
+                                <img src="image/Raspberries.jpg" alt="Raspberries">
+
+                                <span class="product-category">
+                                    Fruits
+                                </span>
+
+                            </div>
+
+                            <div class="product-body">
+
+                                <h4>
+                                    Raspberries
+                                </h4>
+
+                                <p>
+                                    Naturally fresh raspberries with
+                                    excellent taste and quality.
+                                </p>
+
+                                <div class="product-footer">
+
+                                    <strong>
+                                        $12.99 / kg
+                                    </strong>
+
+                                    <button type="button" class="add-cart-btn">
+
+                                        <i class="fa-solid fa-bag-shopping"></i>
+                                        Add to cart
+
+                                    </button>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Product 4 -->
+                    <div class="col-12 col-sm-6 col-xl-4">
+
+                        <div class="product-card">
+
+                            <div class="product-image">
+
+                                <img src="image/grapes.jpg" alt="Grapes">
+
+                                <span class="product-category">
+                                    Fruits
+                                </span>
+
+                            </div>
+
+                            <div class="product-body">
+
+                                <h4>
+                                    Grapes
+                                </h4>
+
+                                <p>
+                                    Sweet and fresh grapes harvested
+                                    from selected farms.
+                                </p>
+
+                                <div class="product-footer">
+
+                                    <strong>
+                                        $12.99 / kg
+                                    </strong>
+
+                                    <button type="button" class="add-cart-btn">
+
+                                        <i class="fa-solid fa-bag-shopping"></i>
+                                        Add to cart
+
+                                    </button>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Product 5 -->
+                    <div class="col-12 col-sm-6 col-xl-4">
+
+                        <div class="product-card">
+
+                            <div class="product-image">
+
+                                <img src="image/carrot.jpg" alt="Carrot">
+
+                                <span class="product-category">
+                                    Vegetables
+                                </span>
+
+                            </div>
+
+                            <div class="product-body">
+
+                                <h4>
+                                    Carrot
+                                </h4>
+
+                                <p>
+                                    Crunchy fresh carrots packed with
+                                    natural nutrients.
+                                </p>
+
+                                <div class="product-footer">
+
+                                    <strong>
+                                        $8.99 / kg
+                                    </strong>
+
+                                    <button type="button" class="add-cart-btn">
+
+                                        <i class="fa-solid fa-bag-shopping"></i>
+                                        Add to cart
+
+                                    </button>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Product 6 -->
+                    <div class="col-12 col-sm-6 col-xl-4">
+
+                        <div class="product-card">
+
+                            <div class="product-image">
+
+                                <img src="image/potato.jpg" alt="Potato">
+
+                                <span class="product-category">
+                                    Vegetables
+                                </span>
+
+                            </div>
+
+                            <div class="product-body">
+
+                                <h4>
+                                    Potato
+                                </h4>
+
+                                <p>
+                                    Fresh farm potatoes suitable for
+                                    everyday cooking.
+                                </p>
+
+                                <div class="product-footer">
+
+                                    <strong>
+                                        $6.99 / kg
+                                    </strong>
+
+                                    <button type="button" class="add-cart-btn">
+
+                                        <i class="fa-solid fa-bag-shopping"></i>
+                                        Add to cart
+
+                                    </button>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Product 7 -->
+                    <div class="col-12 col-sm-6 col-xl-4">
+
+                        <div class="product-card">
+
+                            <div class="product-image">
+
+                                <img src="image/blueberry.jpg" alt="Blueberry">
+
+                                <span class="product-category">
+                                    Fruits
+                                </span>
+
+                            </div>
+
+                            <div class="product-body">
+
+                                <h4>
+                                    Blueberry
+                                </h4>
+
+                                <p>
+                                    Fresh blueberries with a naturally
+                                    sweet and refreshing taste.
+                                </p>
+
+                                <div class="product-footer">
+
+                                    <strong>
+                                        $14.99 / kg
+                                    </strong>
+
+                                    <button type="button" class="add-cart-btn">
+
+                                        <i class="fa-solid fa-bag-shopping"></i>
+                                        Add to cart
+
+                                    </button>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Product 8 -->
+                    <div class="col-12 col-sm-6 col-xl-4">
+
+                        <div class="product-card">
+
+                            <div class="product-image">
+
+                                <img src="image/Grape.jpg" alt="Green Grapes">
+
+                                <span class="product-category">
+                                    Fruits
+                                </span>
+
+                            </div>
+
+                            <div class="product-body">
+
+                                <h4>
+                                    Green Grapes
+                                </h4>
+
+                                <p>
+                                    Crisp and juicy green grapes with
+                                    natural sweetness.
+                                </p>
+
+                                <div class="product-footer">
+
+                                    <strong>
+                                        $11.99 / kg
+                                    </strong>
+
+                                    <button type="button" class="add-cart-btn">
+
+                                        <i class="fa-solid fa-bag-shopping"></i>
+                                        Add to cart
+
+                                    </button>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Product 9 -->
+                    <div class="col-12 col-sm-6 col-xl-4">
+
+                        <div class="product-card">
+
+                            <div class="product-image">
+
+                                <img src="image/leaf-1.png" alt="Fresh Leaf">
+
+                                <span class="product-category">
+                                    Vegetables
+                                </span>
+
+                            </div>
+
+                            <div class="product-body">
+
+                                <h4>
+                                    Fresh Leaf
+                                </h4>
+
+                                <p>
+                                    Fresh green leaves perfect for
+                                    healthy meals and salads.
+                                </p>
+
+                                <div class="product-footer">
+
+                                    <strong>
+                                        $5.99 / kg
+                                    </strong>
+
+                                    <button type="button" class="add-cart-btn">
+
+                                        <i class="fa-solid fa-bag-shopping"></i>
+                                        Add to cart
+
+                                    </button>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- =================================================
+                     PAGINATION
+                ================================================== -->
+
+                <nav class="shop-pagination" aria-label="Shop pagination">
+
+                    <ul class="pagination justify-content-center">
+
+                        <li class="page-item">
+                            <a class="page-link" href="#">
+                                <i class="fa-solid fa-chevron-left"></i>
+                            </a>
+                        </li>
+
+                        <li class="page-item active">
+                            <a class="page-link" href="#">
+                                1
+                            </a>
+                        </li>
+
+                        <li class="page-item">
+                            <a class="page-link" href="#">
+                                2
+                            </a>
+                        </li>
+
+                        <li class="page-item">
+                            <a class="page-link" href="#">
+                                3
+                            </a>
+                        </li>
+
+                        <li class="page-item">
+                            <a class="page-link" href="#">
+                                4
+                            </a>
+                        </li>
+
+                        <li class="page-item">
+                            <a class="page-link" href="#">
+                                5
+                            </a>
+                        </li>
+
+                        <li class="page-item">
+                            <a class="page-link" href="#">
+                                6
+                            </a>
+                        </li>
+
+                        <li class="page-item">
+                            <a class="page-link" href="#">
+                                <i class="fa-solid fa-chevron-right"></i>
+                            </a>
+                        </li>
+
+                    </ul>
+
+                </nav>
+
+            </section>
+
+        </div>
+
+    </main>
+
+
+    <!-- =====================================================
+         FOOTER
+    ====================================================== -->
+
+    <footer class="site-footer">
+
+        <div class="container">
+
+            <!-- Newsletter -->
+            <div class="row align-items-center footer-top">
+
+                <div class="col-12 col-lg-3 text-center text-lg-start">
+
+                    <h2 class="footer-logo">
+                        Fruitables
+                    </h2>
+
+                    <p class="footer-tagline">
+                        Fresh Products
+                    </p>
+
+                </div>
+
+
+                <div class="col-12 col-lg-6 my-4 my-lg-0">
+
+                    <div class="newsletter">
+
+                        <input type="email" placeholder="Your Email" aria-label="Email address">
+
+                        <button type="button">
+                            Subscribe Now
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-12 col-lg-3">
+
+                    <div class="social-icons">
+
+                        <a href="#" aria-label="Twitter">
+                            <i class="fa-brands fa-twitter"></i>
+                        </a>
+
+                        <a href="#" aria-label="Facebook">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+
+                        <a href="#" aria-label="YouTube">
+                            <i class="fa-brands fa-youtube"></i>
+                        </a>
+
+                        <a href="#" aria-label="LinkedIn">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <hr class="footer-divider">
+
+
+            <!-- Footer Links -->
+            <div class="row gy-4">
+
+                <!-- About -->
+                <div class="col-12 col-md-6 col-lg-3">
+
+                    <h3>
+                        Why People Like Us!
+                    </h3>
+
+                    <p>
+                        Fresh and quality fruits and vegetables
+                        delivered directly to your doorstep.
+                    </p>
+
+                    <a href="#" class="btn btn-outline-warning rounded-pill">
+
+                        Read More
+
+                    </a>
+
+                </div>
+
+
+                <!-- Shop Info -->
+                <div class="col-12 col-sm-6 col-lg-3">
+
+                    <h3>
+                        Shop Info
+                    </h3>
+
+                    <ul>
+
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms & Conditions</a></li>
+                        <li><a href="#">Return Policy</a></li>
+                        <li><a href="#">FAQs & Help</a></li>
+
+                    </ul>
+
+                </div>
+
+
+                <!-- Account -->
+                <div class="col-12 col-sm-6 col-lg-3">
+
+                    <h3>
+                        Account
+                    </h3>
+
+                    <ul>
+
+                        <li><a href="#">My Account</a></li>
+                        <li><a href="#">Shop Details</a></li>
+                        <li><a href="cart.html">Shopping Cart</a></li>
+                        <li><a href="#">Wishlist</a></li>
+                        <li><a href="#">Order History</a></li>
+                        <li><a href="#">International Orders</a></li>
+
+                    </ul>
+
+                </div>
+
+
+                <!-- Contact -->
+                <div class="col-12 col-md-6 col-lg-3">
+
+                    <h3>
+                        Contact
+                    </h3>
+
+                    <ul class="contact-info">
+
+                        <li>
+                            <i class="fa-solid fa-location-dot"></i>
+                            1428 Neru Rd, NY 48247
+                        </li>
+
+                        <li>
+                            <i class="fa-solid fa-envelope"></i>
+                            example@gmail.com
+                        </li>
+
+                        <li>
+                            <i class="fa-solid fa-phone"></i>
+                            +91 987-6528-731
+                        </li>
+
+                    </ul>
+
+                    <p>
+                        Payment Accepted
+                    </p>
+
+                    <img src="image/payment.png" alt="Payment methods" class="img-fluid payment-image">
+
+                </div>
+
+            </div>
+
+
+            <hr class="footer-divider">
+
+
+            <!-- Copyright -->
+            <div class="row footer-bottom">
+
+                <div class="col-12 col-md-6 text-center text-md-start">
+
+                    <p>
+                        <i class="fa-solid fa-copyright"></i>
+
+                        <a href="#">
+                            Your Site Name
+                        </a>
+
+                        , All rights reserved.
+
+                    </p>
+
+                </div>
+
+
+                <div class="col-12 col-md-6 text-center text-md-end">
+
+                    <p>
+
+                        Designed By
+                        <a href="#">
+                            HTML Codex
+                        </a>
+
+                        |
+                        Distributed By
+                        <a href="#">
+                            ThemeWagen
+                        </a>
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous">
+        </script>
+
+</body>
+
+</html>
